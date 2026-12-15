@@ -1,0 +1,9 @@
+.streamlit/secrets.toml
+data/*
+!data/.gitkeep
+__pycache__/
+*.pyc
+venv/
+.venv/
+.DS_Store
+.pytest_cache/

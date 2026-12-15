@@ -2,6 +2,8 @@
 
 A content-based movie recommender built with Python and Streamlit. Pick a movie you like and get five similar ones, shown as poster cards with year, rating, plot summary and a similarity score.
 
+**Live demo:** [cinematch-sayooj.streamlit.app](https://cinematch-sayooj.streamlit.app/)
+
 ![CineMatch app](screenshots/app.png)
 
 ![Recommendations](screenshots/results.png)

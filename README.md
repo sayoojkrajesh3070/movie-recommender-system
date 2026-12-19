@@ -6,7 +6,20 @@ A content-based movie recommender built with Python and Streamlit. Pick a movie 
 
 ![CineMatch app](screenshots/app.png)
 
+## Screenshots
+
+### Recommendations
 ![Recommendations](screenshots/results.png)
+
+### Filters
+![Filters and ranking](screenshots/filters.png)
+
+### Discover without a movie
+![Discover by filters](screenshots/discover.png)
+
+### Insights
+![Insights](screenshots/insights.png)
+![Insights charts](screenshots/insights-charts.png)
 
 ## Features
 - Content-based recommendations for 4,800 movies from the TMDB 5000 dataset
